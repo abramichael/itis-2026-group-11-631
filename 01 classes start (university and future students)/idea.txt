@@ -1,0 +1,31 @@
+class FutureStudent
+	name: str
+	exam_results: tuple
+	date_of_birth: date
+	university: University
+	course: int
+	citizenship: str
+	education: str
+	
+	def submit_app(university, ...):
+		pass
+		
+	def ask_about_status(university):
+		pass
+	
+class University
+	country: 
+	city: str
+	ranking: 
+	institutes: list
+	est: year
+	applications_of_future_studs: list
+	
+	def accept_application(student):
+		pass
+		
+	def check_status(student, program): -> bool
+		""" check if student can be enrolled this program on budget """
+		pass
+	
+	
